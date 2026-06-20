@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+pandas
+openpyxl
+numpy
+supabase
+python-jobspy
+groq
+sentence-transformers
+scikit-learn
+requests
+beautifulsoup4
+python-dotenv

@@ -1,0 +1,4 @@
+username,profile_url,primary_language,contest_rating,global_ranking,total_solved,easy_solved,medium_solved,hard_solved,acceptance_rate_pct,lang_python3,lang_cpp,lang_java,lang_mysql,skill_fundamental_total,skill_intermediate_total,skill_advanced_total
+tourist,https://codeforces.com/profile/tourist,C++,3486,legendary grandmaster,3015,502,730,1504,61.01,1,2665,23,0,3601,2750,327
+Benq,https://codeforces.com/profile/Benq,C++,3792,legendary grandmaster,3896,528,788,2158,53.62,60,4197,22,0,3914,3281,525
+Errichto,https://codeforces.com/profile/Errichto,C++,2784,international grandmaster,1530,188,376,520,41.17,5,1697,3,0,1391,1002,132

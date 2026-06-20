@@ -1,0 +1,29 @@
+test_env/
+__pycache__/
+*.pyc
+*.pyo
+.watch_log.json
+.pipeline_status.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env files — never commit secrets
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+scripts/.env
+
+# Python data & outputs
+data/uploads/
+outputs/
+models/market_baselines/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
